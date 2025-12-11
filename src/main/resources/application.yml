@@ -7,5 +7,9 @@ appVersion: "1.0.0"
 application:
   security:
     jwt:
-      secret-key: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970 # Una clave secreta fuerte (mínimo 256 bits, codificada en Base64)
-      expiration: 86400000
+      secret-key: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+
+twilio:
+  account-sid: ${ACCOUNT_SID}  # Tu Account SID de Twilio
+  auth-token: ${AUTH_TOKEN}   # Tu Auth Token de Twilio
+  phone-number: ${PHONE_NUMBER}
